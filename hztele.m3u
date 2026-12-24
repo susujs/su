@@ -147,8 +147,8 @@ http://10.10.10.10:4022/rtp/233.50.201.146:5140?fcc=115.233.40.137:8027
 http://10.10.10.10:4022/rtp/233.50.201.144:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/湖北卫视.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221228102/10000100000000060000000002242149_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖北卫视
 http://10.10.10.10:4022/rtp/233.50.201.114:5140?fcc=115.233.40.137:8027
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/江西卫视.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221229127/10000100000000060000000004835832_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江西卫视
-http://10.10.10.10:4022/rtp/233.50.201.145:5140?fcc=115.233.40.137:8027
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/LionixQ/Zhejiang_Telecom_IPTV@main/Logo/江西卫视4K.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221229127/10000100000000060000000004835832_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江西卫视
+http://10.10.10.10:4022/rtp/233.50.202.123:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/LionixQ/Zhejiang_Telecom_IPTV@main/Logo/重庆卫视4K.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221229061/10000100000000060000000004835834_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",重庆卫视
 http://10.10.10.10:4022/rtp/233.50.202.122:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://cdn.jsdelivr.net/gh/LionixQ/Zhejiang_Telecom_IPTV@main/Logo/贵州卫视4K.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221229044/10000100000000060000000004835835_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",贵州卫视
@@ -173,8 +173,8 @@ http://10.10.10.10:4022/rtp/233.50.202.46:5140?fcc=115.233.40.137:8027
 http://10.10.10.10:4022/rtp/233.50.202.44:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/陕西卫视.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221227826/10000100000000060000000000304223_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",陕西卫视
 http://10.10.10.10:4022/rtp/233.50.201.59:5140?fcc=115.233.40.137:8027
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/LionixQ/Zhejiang_Telecom_IPTV@main/Logo/山西卫视4K.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221227787/10000100000000060000000000304213_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",山西卫视
-http://10.10.10.10:4022/rtp/233.50.202.123:5140?fcc=115.233.40.137:8027
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/山西卫视.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221227787/10000100000000060000000000304213_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",山西卫视
+http://10.10.10.10:4022/rtp/233.50.201.51:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/内蒙古卫视.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221229147/10000100000000060000000004969231_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",内蒙古卫视
 http://10.10.10.10:4022/rtp/233.50.201.148:5140?fcc=115.233.40.137:8027
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/青海卫视.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.40.137/TVOD/88888913/224/3221227765/10000100000000060000000000304132_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",青海卫视
